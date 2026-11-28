@@ -7,7 +7,7 @@ I build LLM systems end to end: retrieval-augmented generation, agentic workflow
 | Project | What it does | Result |
 |---|---|---|
 | [Text2SQL-LoRA](https://github.com/khush-ahuja/Text2SQL-LoRA) | LoRA fine-tune of Qwen2.5-0.5B for text-to-SQL on a single T4 | Execution accuracy 50.7% → 86.5%, beating zero-shot Qwen2.5-3B (57.3%) |
-| [DocPilot](https://github.com/khush-ahuja/DocPilot) | Agentic corrective RAG (LangGraph, Qdrant, FastAPI) that grades, rewrites, cites and self-checks | Benchmarked against plain RAG on SQuAD 2.0, with error analysis |
+| [DocPilot](https://github.com/khush-ahuja/DocPilot) | Agentic corrective RAG (LangGraph, Qdrant, FastAPI) that grades, rewrites, cites and self-checks · **[Live demo](https://docpilot-khush.streamlit.app)** | Benchmarked against plain RAG on SQuAD 2.0, with error analysis |
 | [ResearchCrew](https://github.com/khush-ahuja/ResearchCrew) | Multi-agent research assistant: planner, parallel web researchers, writer and critic | Produces cited reports; offline test suite for the citation checks |
 | [JobFit](https://github.com/khush-ahuja/JobFit) | Resume vs job-description matcher with evidence-backed scoring | Fabrication guard keeps every rewrite grounded in the original resume |
 | [VisionScribe-AI](https://github.com/khush-ahuja/VisionScribe-AI) | Image captioning: CNN encoder + LSTM decoder with beam search | BLEU-4 0.207 on Flickr8k (ResNet-50) |
