@@ -11,7 +11,7 @@ I build LLM systems end to end: retrieval-augmented generation, agentic workflow
 | [EvalGate](https://github.com/khush-ahuja/EvalGate) | Statistically honest comparisons and CI regression gates for LLM systems: multi-run evals, confidence intervals, sample-size planning, per-question significance tests | In 1,000 simulated comparisons, cut false regression alarms from 83% to 10% while still catching 98% of real regressions |
 | [ResearchCrew](https://github.com/khush-ahuja/ResearchCrew) | Multi-agent research assistant: planner, parallel web researchers, writer and critic · **[Live demo](https://researchcrew-khush.streamlit.app)** | 81.5% of cited sentences (22 of 27) backed by their source, checked by a separate judge model |
 | [JobFit](https://github.com/khush-ahuja/JobFit) | Resume vs job-description matcher with evidence-backed scoring · **[Live demo](https://jobfit-khush.streamlit.app)** | Fabrication guard keeps every rewrite grounded in the original resume |
-| [VisionScribe-AI](https://github.com/khush-ahuja/VisionScribe-AI) | Image captioning: CNN encoder + LSTM decoder with beam search | BLEU-4 0.207 on Flickr8k (ResNet-50) |
+| [VisionScribe-AI](https://github.com/khush-ahuja/VisionScribe-AI) | Image captioning: CNN encoder + LSTM decoder with beam search | ResNet-50 vs DenseNet-121 encoders compared under identical settings; 18 CPU tests in CI |
 
 ### Stack
 
