@@ -7,7 +7,7 @@ I build LLM systems and measure whether they work: retrieval, agents, fine-tunin
 | Project | What it is | What it showed |
 |---|---|---|
 | [SlotServe](https://github.com/khush-ahuja/SlotServe) | LLM inference server built from PyTorch up: continuous batching, prefix cache, speculative decoding, OpenAI-style API | Every combination of optimisations returns the same tokens as running each request alone, enforced by tests |
-| [Text2SQL-LoRA](https://github.com/khush-ahuja/Text2SQL-LoRA) | LoRA fine-tune of Qwen2.5-0.5B on a single T4 · **[Demo](https://huggingface.co/spaces/khush-ahuja/text2sql-lora)** · **[Model](https://huggingface.co/khush-ahuja/qwen2.5-0.5b-text2sql-lora)** | Execution accuracy 50.7% → 86.5% on 489 held-out questions; Qwen2.5-3B prompted zero-shot scores 57.3% |
+| [Text2SQL-LoRA](https://github.com/khush-ahuja/Text2SQL-LoRA) | LoRA fine-tune of Qwen2.5-0.5B on a single T4 · **[Demo](https://huggingface.co/spaces/khush-ahuja/text2sql-lora)** · **[Model](https://huggingface.co/khush-ahuja/qwen2.5-0.5b-text2sql-lora)** | Execution accuracy 50.7% → 84.9% on 489 held-out questions (85.3% on schemas never seen in training); Qwen2.5-3B with 8 examples in its prompt reaches 60.9% |
 | [VisionScribe-AI](https://github.com/khush-ahuja/VisionScribe-AI) | Image captioning in PyTorch: CNN encoder, LSTM decoder with and without attention, beam search | Attention lifted BLEU-4 from 0.200 to 0.228 (95% CI of the gain 0.017–0.041), about half the gap to pretrained BLIP; the choice of CNN made no difference |
 
 ### Retrieval and agents
