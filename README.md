@@ -10,6 +10,7 @@ I build LLM systems end to end: retrieval-augmented generation, agentic workflow
 | [DocPilot](https://github.com/khush-ahuja/DocPilot) | Agentic corrective RAG (LangGraph, Qdrant, FastAPI) that grades, rewrites, cites and self-checks · **[Live demo](https://docpilot-khush.streamlit.app)** · **[Hosted MCP server](https://huggingface.co/spaces/khush-ahuja/docpilot-mcp)** | Lost to plain RAG on SQuAD 2.0 (78.3% vs 83.3%); error analysis traced 6 of 7 losses to the router, and the fix brought it level at 83.3%; over 5 repeat runs it still ties (84.0% vs 83.0%), yet EvalGate flags 3 questions it reliably misses |
 | [EvalGate](https://github.com/khush-ahuja/EvalGate) | Statistically honest comparisons and CI regression gates for LLM systems: multi-run evals, confidence intervals, sample-size planning, per-question significance tests | In 1,000 simulated comparisons, cut false regression alarms from 83% to 10% while still catching 98% of real regressions |
 | [TestGuard](https://github.com/khush-ahuja/TestGuard) | CI check that fails when a change deletes, skips or weakens tests, e.g. an AI coding agent commenting out an assertion to get green · GitHub Action for Python, JS/TS, Go and Java tests | On the last 300 commits each of requests, flask and httpx, flagged 28 of 173 test-touching commits; tests that are only moved are not flagged |
+| [LocalDesk](https://github.com/khush-ahuja/LocalDesk) | Self-hosted support-ticket triage: n8n workflow + local models in Ollama, one `docker compose up`, no API keys; the model classifies and drafts, code decides what needs a person | Three local models tied at 75% accuracy, but llama3.2:3b sent all 3 safety tickets out as auto-ready drafts; a code-side safety rule now routes them to a person |
 | [RerankBench](https://github.com/khush-ahuja/RerankBench) | Benchmark of BM25, dense and hybrid retrieval with and without cross-encoder rerankers on 1,000 SQuAD 2.0 questions, paired significance tests via EvalGate | A 22M MiniLM reranker lifted top-1 retrieval from 71.3% to 88.3%; the 278M bge-reranker-base cut it to 54.4% |
 | [ResearchCrew](https://github.com/khush-ahuja/ResearchCrew) | Multi-agent research assistant: planner, parallel web researchers, writer and critic · **[Live demo](https://researchcrew-khush.streamlit.app)** | 81.5% of cited sentences (22 of 27) backed by their source, checked by a separate judge model |
 | [JobFit](https://github.com/khush-ahuja/JobFit) | Resume vs job-description matcher with evidence-backed scoring · **[Live demo](https://jobfit-khush.streamlit.app)** | Fabrication guard keeps every rewrite grounded in the original resume |
@@ -17,7 +18,7 @@ I build LLM systems end to end: retrieval-augmented generation, agentic workflow
 
 ### Stack
 
-Python · PyTorch · Hugging Face (Transformers, PEFT) · LangChain · LangGraph · DSPy · MCP · Qdrant · LLM evaluation · FastAPI · SQL · Docker · AWS · Azure
+Python · PyTorch · Hugging Face (Transformers, PEFT) · LangChain · LangGraph · DSPy · MCP · n8n · Ollama · Qdrant · LLM evaluation · FastAPI · SQL · Docker · AWS · Azure
 
 ### Get in touch
 
