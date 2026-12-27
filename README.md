@@ -26,6 +26,7 @@ I build LLM systems and measure whether they work: retrieval, agents, fine-tunin
 |---|---|---|
 | [EvalGate](https://github.com/khush-ahuja/EvalGate) | Tells a real LLM regression from run-to-run noise · CLI, Python API, GitHub Action | False alarms down from 83% to 10% over 1,000 simulated comparisons, still catching 98% of real regressions |
 | [EvalGate-MCP](https://github.com/khush-ahuja/EvalGate-MCP) | The same statistics as tools for coding agents (Claude Code, Cursor) | Answers INCONCLUSIVE, and how many runs to add, when there is too little data to pass |
+| [SkillBench](https://github.com/khush-ahuja/SkillBench) | Checker and benchmark for agent skills (SKILL.md): broken links, oversized skills, look-alike descriptions, and whether a model picks the right skill | 71% of 3,978 skills in the largest public collection never say when to use them; 151 run past ~5,000 tokens |
 | [TestGuard](https://github.com/khush-ahuja/TestGuard) | GitHub Action that fails when a change weakens the tests, e.g. an agent commenting out an assertion | Flagged 28 of 173 test-touching commits in requests, flask and httpx |
 
 ### Stack
